@@ -14,3 +14,10 @@
 .ring-card:hover .ring{filter:drop-shadow(0 0 9px #d8b45b55)}
 @media(max-width:1100px){.ring-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.ring-grid{gap:8px}.ring-card{padding:11px;gap:9px}.ring{width:62px;height:62px;flex-basis:62px}.ring:before{inset:4px}.ring-inner strong{font-size:14px}.ring-card>div:last-child b{font-size:8px}.ring-card>div:last-child small{font-size:8px}}
+
+.chart-level-legend{display:flex;align-items:center;gap:17px;flex-wrap:wrap;padding:11px 3px 1px;color:#a79c81;font-size:9px;letter-spacing:1px}
+.chart-level-legend span{display:flex;align-items:center;gap:6px}
+.chart-level-legend i{display:inline-block;width:17px;height:2px;border-radius:2px}
+.legend-entry{background:#d8b45b}.legend-stop{background:#e47777}.legend-target{background:#68c99a}
+.chart-level-legend small{color:#77766e;letter-spacing:0;font-size:9px;margin-left:auto}
+@media(max-width:680px){.chart-level-legend{gap:9px}.chart-level-legend small{width:100%;margin:2px 0 0}}
