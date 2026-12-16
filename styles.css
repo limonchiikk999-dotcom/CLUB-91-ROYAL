@@ -139,3 +139,6 @@ body.intro-open{overflow:hidden}
   #presentationTitle,#presentationCopy{clip-path:none!important}
   #presentationTitle.is-drawing-title,#presentationCopy.is-drawing-copy{animation:none!important}
 }
+
+/* Keep the full-report action hidden until the final presentation step. */
+#presentationFull[hidden]{display:none!important}
