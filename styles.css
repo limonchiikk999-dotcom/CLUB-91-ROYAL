@@ -140,5 +140,26 @@ body.intro-open{overflow:hidden}
   #presentationTitle.is-drawing-title,#presentationCopy.is-drawing-copy{animation:none!important}
 }
 
+/* Reveal the entire paragraph simultaneously, not line by line. */
+#presentationCopy{
+  clip-path:none!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+  will-change:opacity,filter;
+}
+#presentationCopy.is-drawing-copy{
+  animation:royalRevealWholeCopy var(--draw-duration,6.5s) cubic-bezier(.2,.65,.25,1) forwards,
+            presentationNeonFlow 9s linear infinite;
+}
+@keyframes royalRevealWholeCopy{
+  0%{opacity:0;filter:blur(8px) drop-shadow(0 0 2px #e8c87918)}
+  35%{opacity:.42;filter:blur(4px) drop-shadow(0 0 7px #e8c87935)}
+  100%{opacity:1;filter:blur(0) drop-shadow(0 0 5px #d8b45b20)}
+}
+@media(prefers-reduced-motion:reduce){
+  #presentationCopy{opacity:1!important;filter:none!important}
+  #presentationCopy.is-drawing-copy{animation:none!important}
+}
+
 /* Keep the full-report action hidden until the final presentation step. */
 #presentationFull[hidden]{display:none!important}
