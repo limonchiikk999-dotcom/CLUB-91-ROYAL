@@ -57,3 +57,18 @@
 @media(prefers-reduced-motion:reduce){.royal-intro *,.royal-intro:before{animation:none!important;transition:none!important}.royal-intro .intro-crest,.royal-intro .intro-kicker,.royal-intro .intro-title,.royal-intro .intro-tagline,.royal-intro .intro-enter,.royal-intro .intro-skip{opacity:1;transform:none}}
 
 body.intro-open{overflow:hidden}
+
+
+/* CINEMATIC TYPEWRITER MARKET REPORT */
+.typewriter-block{min-height:190px;animation:insightReveal .55s ease both}
+.typewriter-block h3{opacity:0;transform:translateY(8px)}
+.typewriter-block h3.typing-title-visible{animation:typingTitleIn .65s ease forwards}
+.typewriter-block p{min-height:58px;white-space:normal;overflow-wrap:anywhere;color:#d0c8b7;font-size:13px;line-height:2;max-width:1080px}
+.typing-cursor{display:inline-block;width:2px;height:15px;margin-left:4px;vertical-align:-2px;background:#e6c574;box-shadow:0 0 12px #d8b45b;animation:typingBlink .8s steps(2,end) infinite}
+.typewriter-complete{border-color:#b18b4540}
+.report-skip{position:sticky;top:10px;float:right;z-index:3;border:1px solid #a9864855;background:#0d0e0c;color:#cdb477;padding:9px 12px;border-radius:4px;font:700 9px Manrope,sans-serif;letter-spacing:1px;cursor:pointer}
+.report-skip:hover{border-color:#e4c477;color:#f5dfa4}
+@keyframes typingTitleIn{to{opacity:1;transform:translateY(0)}}
+@keyframes typingBlink{to{opacity:0}}
+@media(max-width:560px){.typewriter-block{min-height:230px}.typewriter-block p{font-size:12px;line-height:1.9}.report-skip{font-size:8px;padding:8px}}
+@media(prefers-reduced-motion:reduce){.typewriter-block h3{opacity:1;transform:none}.typing-cursor{animation:none}}
