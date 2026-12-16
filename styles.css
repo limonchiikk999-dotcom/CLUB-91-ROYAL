@@ -107,114 +107,12 @@ body.intro-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){#presentationTitle,#presentationCopy{animation:none!important;background-position:center}}
 
 
-/* SMOOTH GOLDEN DRAW-ON TEXT REVEAL */
-#presentationTitle,#presentationCopy{
-  clip-path:inset(0 100% 0 0);
-  opacity:1;
-  will-change:clip-path,filter;
-}
-#presentationTitle.is-drawing-title{
-  animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards,
-            presentationNeonFlow 9s linear infinite;
-}
-#presentationCopy.is-drawing-copy{
-  animation:royalDrawCopy var(--draw-duration,6.5s) cubic-bezier(.42,0,.22,1) forwards,
-            presentationNeonFlow 9s linear infinite;
-}
-#presentationCopy.is-drawing-copy{
-  --draw-duration:6.5s;
-}
-#presentationBody{overflow:visible}
-@keyframes royalDrawTitle{
-  0%{clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 2px #e8c87922)}
-  45%{filter:drop-shadow(0 0 9px #e8c87955)}
-  100%{clip-path:inset(0 0 0 0);filter:drop-shadow(0 0 7px #d8b45b35)}
-}
-@keyframes royalDrawCopy{
-  0%{clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 2px #e8c87918)}
-  45%{filter:drop-shadow(0 0 7px #e8c87945)}
-  100%{clip-path:inset(0 0 0 0);filter:drop-shadow(0 0 5px #d8b45b20)}
-}
-@media(prefers-reduced-motion:reduce){
-  #presentationTitle,#presentationCopy{clip-path:none!important}
-  #presentationTitle.is-drawing-title,#presentationCopy.is-drawing-copy{animation:none!important}
-}
-
-/* Reveal the entire paragraph simultaneously, not line by line. */
-#presentationCopy{
-  clip-path:none!important;
-  -webkit-mask-image:none!important;
-  mask-image:none!important;
-  will-change:opacity,filter;
-}
-#presentationCopy.is-drawing-copy{
-  animation:royalRevealWholeCopy var(--draw-duration,6.5s) cubic-bezier(.2,.65,.25,1) forwards,
-            presentationNeonFlow 9s linear infinite;
-}
-@keyframes royalRevealWholeCopy{
-  0%{opacity:0;filter:blur(8px) drop-shadow(0 0 2px #e8c87918)}
-  35%{opacity:.42;filter:blur(4px) drop-shadow(0 0 7px #e8c87935)}
-  100%{opacity:1;filter:blur(0) drop-shadow(0 0 5px #d8b45b20)}
-}
-@media(prefers-reduced-motion:reduce){
-  #presentationCopy{opacity:1!important;filter:none!important}
-  #presentationCopy.is-drawing-copy{animation:none!important}
-}
-
-/* Keep the full-report action hidden until the final presentation step. */
-#presentationFull[hidden]{display:none!important}
-
-/* Sequential line-by-line reveal for analysis descriptions */
-#presentationCopy{opacity:1!important;filter:none!important;clip-path:none!important}
-#presentationCopy .presentation-draw-line{
-  display:block;
-  width:fit-content;
-  max-width:100%;
-  clip-path:inset(0 100% 0 0);
-  opacity:.25;
-  animation:royalLineDraw 1.1s cubic-bezier(.35,.05,.2,1) forwards;
-  animation-delay:var(--line-delay,0ms);
-  will-change:clip-path,opacity,filter;
-}
-@keyframes royalLineDraw{
-  0%{clip-path:inset(0 100% 0 0);opacity:.2;filter:blur(3px) drop-shadow(0 0 2px #e8c87922)}
-  65%{opacity:.85;filter:blur(1px) drop-shadow(0 0 8px #e8c87955)}
-  100%{clip-path:inset(0 0 0 0);opacity:1;filter:blur(0) drop-shadow(0 0 5px #d8b45b20)}
-}
-@media(prefers-reduced-motion:reduce){#presentationCopy .presentation-draw-line{animation:none!important;clip-path:none!important;opacity:1!important}}
-
-/* Strictly sequential line reveal: the next line is added only after the current one finishes. */
-#presentationCopy .presentation-draw-line{display:block;width:fit-content;max-width:100%;clip-path:inset(0 100% 0 0);opacity:.2;filter:blur(3px)}
-#presentationCopy .presentation-draw-line.line-active{animation:royalLineDraw 1.5s cubic-bezier(.35,.05,.2,1) forwards}
-@keyframes royalLineDraw{0%{clip-path:inset(0 100% 0 0);opacity:.2;filter:blur(3px) drop-shadow(0 0 2px #e8c87922)}65%{opacity:.85;filter:blur(1px) drop-shadow(0 0 8px #e8c87955)}100%{clip-path:inset(0 0 0 0);opacity:1;filter:blur(0) drop-shadow(0 0 5px #d8b45b20)}}
-
-/* Each description line uses the exact same left-to-right drawing reveal as the heading. */
-#presentationCopy .presentation-draw-line{
-  display:block!important;
-  width:fit-content;
-  max-width:100%;
-  clip-path:inset(0 100% 0 0)!important;
-  opacity:1!important;
-  filter:drop-shadow(0 0 2px #e8c87922);
-  animation:none;
-}
-#presentationCopy .presentation-draw-line.line-active{
-  animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards!important;
-}
-
-
-/* FIX: make each sequentially-created description line render its own gold text gradient. */
-#presentationCopy .presentation-draw-line{
-  background:linear-gradient(105deg,#8c6729 0%,#f7df9c 22%,#fff8df 38%,#c99b45 58%,#fff0bd 76%,#9c742f 100%);
-  background-size:220% 100%;
-  background-position:0 center;
-  background-clip:text;
-  -webkit-background-clip:text;
-  color:transparent;
-  -webkit-text-fill-color:transparent;
-  text-shadow:none;
-}
-#presentationCopy .presentation-draw-line.line-active{
-  animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards,
-            presentationNeonFlow 9s linear infinite!important;
-}
+/* ROYAL DRAW-ON: heading, then each visual text line in sequence */
+#presentationTitle{clip-path:inset(0 100% 0 0);will-change:clip-path,filter}
+#presentationTitle.is-drawing-title{animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards,presentationNeonFlow 9s linear infinite}
+#presentationCopy{display:block;max-width:100%;overflow:visible;background:none!important;color:#e8d7ad;-webkit-text-fill-color:initial}
+#presentationCopy .presentation-draw-line{display:block;width:max-content;max-width:100%;white-space:nowrap;margin:0 auto;color:transparent;-webkit-text-fill-color:transparent;background:linear-gradient(105deg,#8c6729 0%,#f7df9c 22%,#fff8df 38%,#c99b45 58%,#fff0bd 76%,#9c742f 100%);background-size:220% 100%;background-clip:text;-webkit-background-clip:text;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 50%,transparent 50%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 50%,transparent 50%,transparent 100%);-webkit-mask-size:200% 100%;mask-size:200% 100%;-webkit-mask-position:100% 0;mask-position:100% 0;filter:drop-shadow(0 0 2px #e8c87922);opacity:1}
+#presentationCopy .presentation-draw-line.line-active{animation:royalLineDrawOn 3s cubic-bezier(.42,0,.22,1) forwards,presentationNeonFlow 9s linear infinite}
+@keyframes royalLineDrawOn{0%{-webkit-mask-position:100% 0;mask-position:100% 0;filter:blur(2px) drop-shadow(0 0 2px #e8c87922)}55%{filter:blur(.5px) drop-shadow(0 0 10px #e8c87970)}100%{-webkit-mask-position:0 0;mask-position:0 0;filter:blur(0) drop-shadow(0 0 5px #d8b45b35)}}
+@media(max-width:560px){#presentationCopy .presentation-draw-line{font-size:14px;line-height:1.9}}
+@media(prefers-reduced-motion:reduce){#presentationTitle{clip-path:none!important}#presentationTitle.is-drawing-title{animation:none!important}#presentationCopy .presentation-draw-line{mask:none!important;-webkit-mask:none!important}#presentationCopy .presentation-draw-line.line-active{animation:none!important}}
