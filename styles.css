@@ -114,25 +114,25 @@ body.intro-open{overflow:hidden}
   will-change:clip-path,filter;
 }
 #presentationTitle.is-drawing-title{
-  animation:royalDrawTitle 1.25s cubic-bezier(.22,.72,.18,1) forwards,
-            presentationNeonFlow 5.5s linear infinite;
+  animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards,
+            presentationNeonFlow 9s linear infinite;
 }
 #presentationCopy.is-drawing-copy{
-  animation:royalDrawCopy var(--draw-duration,2.8s) cubic-bezier(.18,.68,.22,1) forwards,
-            presentationNeonFlow 5.5s linear infinite;
+  animation:royalDrawCopy var(--draw-duration,6.5s) cubic-bezier(.42,0,.22,1) forwards,
+            presentationNeonFlow 9s linear infinite;
 }
 #presentationCopy.is-drawing-copy{
-  --draw-duration:2.8s;
+  --draw-duration:6.5s;
 }
 #presentationBody{overflow:visible}
 @keyframes royalDrawTitle{
   0%{clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 2px #e8c87922)}
-  55%{filter:drop-shadow(0 0 13px #e8c87970)}
+  45%{filter:drop-shadow(0 0 9px #e8c87955)}
   100%{clip-path:inset(0 0 0 0);filter:drop-shadow(0 0 7px #d8b45b35)}
 }
 @keyframes royalDrawCopy{
   0%{clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 2px #e8c87918)}
-  55%{filter:drop-shadow(0 0 10px #e8c87955)}
+  45%{filter:drop-shadow(0 0 7px #e8c87945)}
   100%{clip-path:inset(0 0 0 0);filter:drop-shadow(0 0 5px #d8b45b20)}
 }
 @media(prefers-reduced-motion:reduce){
