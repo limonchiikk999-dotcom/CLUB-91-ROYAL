@@ -201,3 +201,20 @@ body.intro-open{overflow:hidden}
 #presentationCopy .presentation-draw-line.line-active{
   animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards!important;
 }
+
+
+/* FIX: make each sequentially-created description line render its own gold text gradient. */
+#presentationCopy .presentation-draw-line{
+  background:linear-gradient(105deg,#8c6729 0%,#f7df9c 22%,#fff8df 38%,#c99b45 58%,#fff0bd 76%,#9c742f 100%);
+  background-size:220% 100%;
+  background-position:0 center;
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  text-shadow:none;
+}
+#presentationCopy .presentation-draw-line.line-active{
+  animation:royalDrawTitle 3.4s cubic-bezier(.42,0,.22,1) forwards,
+            presentationNeonFlow 9s linear infinite!important;
+}
