@@ -182,3 +182,8 @@ body.intro-open{overflow:hidden}
   100%{clip-path:inset(0 0 0 0);opacity:1;filter:blur(0) drop-shadow(0 0 5px #d8b45b20)}
 }
 @media(prefers-reduced-motion:reduce){#presentationCopy .presentation-draw-line{animation:none!important;clip-path:none!important;opacity:1!important}}
+
+/* Strictly sequential line reveal: the next line is added only after the current one finishes. */
+#presentationCopy .presentation-draw-line{display:block;width:fit-content;max-width:100%;clip-path:inset(0 100% 0 0);opacity:.2;filter:blur(3px)}
+#presentationCopy .presentation-draw-line.line-active{animation:royalLineDraw 1.5s cubic-bezier(.35,.05,.2,1) forwards}
+@keyframes royalLineDraw{0%{clip-path:inset(0 100% 0 0);opacity:.2;filter:blur(3px) drop-shadow(0 0 2px #e8c87922)}65%{opacity:.85;filter:blur(1px) drop-shadow(0 0 8px #e8c87955)}100%{clip-path:inset(0 0 0 0);opacity:1;filter:blur(0) drop-shadow(0 0 5px #d8b45b20)}}
