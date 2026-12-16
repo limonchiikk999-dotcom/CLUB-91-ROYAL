@@ -96,3 +96,12 @@ body.intro-open{overflow:hidden}
 @keyframes presentationFadeOut{to{opacity:0;transform:translateY(-18px) scale(.985)}}
 @media(max-width:560px){.analysis-presentation{padding:24px 22px}.presentation-top{font-size:7px;letter-spacing:1px}.presentation-center{min-height:380px}.presentation-center h2{font-size:25px}.presentation-crown{font-size:32px;margin-bottom:16px}#presentationCopy{font-size:14px;line-height:1.9}.presentation-skip{bottom:48px;left:50%;right:auto;transform:translateX(-50%);white-space:nowrap}.presentation-footer{font-size:7px}}
 @media(prefers-reduced-motion:reduce){.analysis-presentation,.analysis-presentation *{animation:none!important;transition:none!important}}
+
+/* SLOW ROYAL NEON TYPEWRITER */
+#presentationTitle,#presentationCopy{background:linear-gradient(105deg,#8c6729 0%,#f7df9c 18%,#fff8df 31%,#c99b45 47%,#fff0bd 62%,#9c742f 78%,#f4dda0 92%,#8c6729 100%);background-size:260% auto;background-position:0% center;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:presentationNeonFlow 5.5s linear infinite;text-shadow:0 0 12px #d8b45b35,0 0 28px #d8b45b18}
+#presentationTitle{filter:drop-shadow(0 0 9px #d8b45b30)}
+#presentationCopy{font-weight:500;letter-spacing:.12px;text-shadow:0 0 10px #d8b45b22}
+#presentationTitle.is-typing,#presentationCopy.is-typing{animation:presentationNeonFlow 3.8s linear infinite,presentationTextGlow 2.4s ease-in-out infinite}
+@keyframes presentationNeonFlow{to{background-position:260% center}}
+@keyframes presentationTextGlow{0%,100%{filter:drop-shadow(0 0 3px #d8b45b28)}50%{filter:drop-shadow(0 0 11px #e8c87975)}}
+@media(prefers-reduced-motion:reduce){#presentationTitle,#presentationCopy{animation:none!important;background-position:center}}
