@@ -105,3 +105,37 @@ body.intro-open{overflow:hidden}
 @keyframes presentationNeonFlow{to{background-position:260% center}}
 @keyframes presentationTextGlow{0%,100%{filter:drop-shadow(0 0 3px #d8b45b28)}50%{filter:drop-shadow(0 0 11px #e8c87975)}}
 @media(prefers-reduced-motion:reduce){#presentationTitle,#presentationCopy{animation:none!important;background-position:center}}
+
+
+/* SMOOTH GOLDEN DRAW-ON TEXT REVEAL */
+#presentationTitle,#presentationCopy{
+  clip-path:inset(0 100% 0 0);
+  opacity:1;
+  will-change:clip-path,filter;
+}
+#presentationTitle.is-drawing-title{
+  animation:royalDrawTitle 1.25s cubic-bezier(.22,.72,.18,1) forwards,
+            presentationNeonFlow 5.5s linear infinite;
+}
+#presentationCopy.is-drawing-copy{
+  animation:royalDrawCopy var(--draw-duration,2.8s) cubic-bezier(.18,.68,.22,1) forwards,
+            presentationNeonFlow 5.5s linear infinite;
+}
+#presentationCopy.is-drawing-copy{
+  --draw-duration:2.8s;
+}
+#presentationBody{overflow:visible}
+@keyframes royalDrawTitle{
+  0%{clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 2px #e8c87922)}
+  55%{filter:drop-shadow(0 0 13px #e8c87970)}
+  100%{clip-path:inset(0 0 0 0);filter:drop-shadow(0 0 7px #d8b45b35)}
+}
+@keyframes royalDrawCopy{
+  0%{clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 2px #e8c87918)}
+  55%{filter:drop-shadow(0 0 10px #e8c87955)}
+  100%{clip-path:inset(0 0 0 0);filter:drop-shadow(0 0 5px #d8b45b20)}
+}
+@media(prefers-reduced-motion:reduce){
+  #presentationTitle,#presentationCopy{clip-path:none!important}
+  #presentationTitle.is-drawing-title,#presentationCopy.is-drawing-copy{animation:none!important}
+}
