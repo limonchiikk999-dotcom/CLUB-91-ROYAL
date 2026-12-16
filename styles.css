@@ -55,4 +55,5 @@
 @keyframes crestAppear{to{opacity:1;transform:scale(1)}}@keyframes orbitTurn{to{transform:rotate(360deg)}}@keyframes crownGlow{50%{filter:brightness(1.35);transform:scale(1.035)}}@keyframes riseReveal{to{opacity:1;transform:translateY(0)}}@keyframes introGold{to{background-position:230% center}}@keyframes ruleSweep{to{transform:translateX(100%)}}@keyframes buttonGold{to{background-position:200% center}}@keyframes particleFloat{0%{opacity:0;transform:translateY(18px) scale(.5)}35%{opacity:.8}75%{opacity:.4}100%{opacity:0;transform:translateY(-38px) scale(1.4)}}@keyframes grainDrift{0%{transform:translate(0,0)}100%{transform:translate(4%,-3%)}}
 @media(max-width:560px){.intro-corner-left{left:15px}.intro-corner-right{right:15px}.intro-corner{font-size:7px}.intro-title{letter-spacing:6px}.intro-tagline{font-size:8px;letter-spacing:2px}}
 @media(prefers-reduced-motion:reduce){.royal-intro *,.royal-intro:before{animation:none!important;transition:none!important}.royal-intro .intro-crest,.royal-intro .intro-kicker,.royal-intro .intro-title,.royal-intro .intro-tagline,.royal-intro .intro-enter,.royal-intro .intro-skip{opacity:1;transform:none}}
-\nbody.intro-open{overflow:hidden}\n
+
+body.intro-open{overflow:hidden}
