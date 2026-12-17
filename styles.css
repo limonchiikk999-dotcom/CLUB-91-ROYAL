@@ -130,3 +130,5 @@ body.intro-open{overflow:hidden}
 .presentation-visual-foot{bottom:max(18px,env(safe-area-inset-bottom));font-size:7px;letter-spacing:1px;color:#71664e}
 @media(max-width:560px){.presentation-visual-head{font-size:7px;letter-spacing:.8px}.presentation-visual-foot{font-size:6px;letter-spacing:.5px}}
 @media(prefers-reduced-motion:reduce){.presentation-visual,.presentation-visual.is-visible{transition:none;transform:none}}
+
+.presentation-skip{z-index:5}
