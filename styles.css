@@ -116,3 +116,17 @@ body.intro-open{overflow:hidden}
 @keyframes royalDrawTitle{0%{clip-path:inset(0 100% 0 0);filter:blur(2px) drop-shadow(0 0 2px #e8c87922)}55%{filter:blur(.5px) drop-shadow(0 0 10px #e8c87970)}100%{clip-path:inset(0 0 0 0);filter:blur(0) drop-shadow(0 0 5px #d8b45b35)}}
 @media(max-width:560px){#presentationCopy .presentation-draw-line{font-size:14px;line-height:1.9}}
 @media(prefers-reduced-motion:reduce){#presentationTitle,#presentationCopy .presentation-draw-line{clip-path:none!important}#presentationTitle.is-drawing-title,#presentationCopy .presentation-draw-line.line-active{animation:none!important}}
+
+
+/* ROYAL VISUAL ENGINE · REAL CANDLE SCENES */
+.analysis-presentation.visual-mode{background:#070807}
+.analysis-presentation.visual-mode .presentation-center{opacity:0;transform:scale(.97);pointer-events:none;transition:opacity .55s ease,transform .55s ease}
+.presentation-visual{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:stretch;background:radial-gradient(ellipse at 50% 45%,#4a35151c,transparent 65%),#080907;opacity:0;visibility:hidden;pointer-events:none;transform:scale(1.035);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.7,.2,1),visibility .7s ease}
+.presentation-visual.is-visible{opacity:1;visibility:visible;transform:scale(1);pointer-events:auto}
+#presentationVisualCanvas{display:block;width:100%;height:100%;min-height:100vh}
+.presentation-visual-head,.presentation-visual-foot{position:absolute;left:clamp(16px,4vw,54px);right:clamp(16px,4vw,54px);display:flex;justify-content:space-between;gap:12px;color:#a89569;font:700 9px Manrope,Arial,sans-serif;letter-spacing:1.6px;z-index:2;pointer-events:none}
+.presentation-visual-head{top:max(22px,env(safe-area-inset-top))}
+.presentation-visual-head b{color:#e5c779;text-align:right}
+.presentation-visual-foot{bottom:max(18px,env(safe-area-inset-bottom));font-size:7px;letter-spacing:1px;color:#71664e}
+@media(max-width:560px){.presentation-visual-head{font-size:7px;letter-spacing:.8px}.presentation-visual-foot{font-size:6px;letter-spacing:.5px}}
+@media(prefers-reduced-motion:reduce){.presentation-visual,.presentation-visual.is-visible{transition:none;transform:none}}
