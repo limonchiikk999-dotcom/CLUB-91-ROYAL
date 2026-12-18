@@ -237,3 +237,10 @@ body.intro-open{overflow:hidden}
 .royal-line-legend span:before{content:"";display:inline-block;width:7px;height:7px;margin:0 6px 0 0;border-radius:50%;background:#4b98ed;box-shadow:0 0 7px #4b98ed66;vertical-align:1px}
 .royal-line-legend span:nth-child(1):before{background:#e8bd54}.royal-line-legend span:nth-child(2):before{background:#d77fb4}.royal-line-legend span:nth-child(3):before{background:#3987db}.royal-line-legend span:nth-child(4):before{background:#e8b83f}.royal-line-legend span:nth-child(5):before{background:#57c69a}.royal-line-legend span:nth-child(6):before{background:#e2c36e}.royal-line-legend span:nth-child(7):before{background:#62c99b}
 @media(max-width:560px){.royal-timeframes{gap:4px}.royal-timeframes .tf{flex:0 0 auto;padding:7px 6px}.royal-line-legend{gap:7px 10px}}
+
+/* AUDIT FIXES: dense mobile timeframe rail and market list */
+.royal-timeframes{display:flex;flex-wrap:wrap;gap:4px}
+.royal-timeframes .tf{min-width:34px;padding:7px 6px}
+.royal-market-options{max-height:min(58vh,460px);overflow-y:auto;overscroll-behavior:contain}
+.royal-option{width:100%;display:flex;align-items:center;gap:10px;text-align:left}
+.royal-line-legend{display:flex;flex-wrap:wrap;gap:7px 12px}
