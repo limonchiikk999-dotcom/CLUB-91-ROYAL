@@ -132,3 +132,33 @@ body.intro-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.presentation-visual,.presentation-visual.is-visible{transition:none;transform:none}}
 
 .presentation-skip{z-index:5}
+
+
+/* JUPITER ROYAL INTRO — cinematic gold planet */
+.royal-intro{background:radial-gradient(ellipse at 50% 42%,rgba(161,112,39,.2) 0%,rgba(71,49,20,.12) 24%,transparent 58%),radial-gradient(ellipse at 50% 110%,#17120a 0%,#080908 54%);}
+.royal-intro:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.06),transparent 35%,rgba(0,0,0,.3));}
+.intro-content{width:min(92vw,620px);padding:26px 12px 34px;}
+.jupiter-crest{width:clamp(220px,54vw,340px);margin-bottom:20px;isolation:isolate;filter:drop-shadow(0 18px 34px rgba(0,0,0,.45));}
+.jupiter-aura{position:absolute;inset:5%;border-radius:50%;background:radial-gradient(circle,rgba(224,176,89,.2) 0%,rgba(176,125,48,.09) 42%,transparent 70%);filter:blur(13px);animation:jupiterAura 5s ease-in-out infinite;}
+.jupiter-planet{position:absolute;z-index:2;width:58%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:radial-gradient(ellipse at 31% 24%,#f4dfae 0%,#c9a66c 17%,#987044 43%,#4e3520 76%,#21180f 100%);box-shadow:inset -18px -8px 30px rgba(10,7,4,.72),inset 8px 5px 17px rgba(255,235,185,.48),0 0 26px rgba(226,177,92,.28),0 0 72px rgba(183,127,49,.16);animation:jupiterTurn 34s linear infinite;}
+.jupiter-planet:before{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,rgba(255,244,208,.42),transparent 32%,rgba(17,11,6,.48) 83%),radial-gradient(ellipse at 22% 30%,transparent 28%,rgba(15,9,4,.34) 100%);z-index:2;}
+.jupiter-bands{position:absolute;inset:-8% -4%;border-radius:50%;background:repeating-linear-gradient(0deg,rgba(73,43,20,.62) 0 5px,rgba(236,203,151,.52) 6px 11px,rgba(155,104,57,.7) 12px 18px,rgba(245,222,177,.35) 19px 24px,rgba(105,65,35,.55) 25px 31px);opacity:.86;transform:rotate(-8deg) scale(1.05);filter:blur(1.2px);}
+.jupiter-storm{position:absolute;z-index:3;width:19%;height:11%;left:58%;top:58%;border-radius:50%;transform:rotate(-18deg);background:radial-gradient(ellipse at 35% 35%,#f2d3a0 0%,#b86d43 48%,#603a2a 100%);box-shadow:0 0 8px rgba(245,190,126,.25),inset -3px -2px 5px rgba(31,15,8,.45);}
+.jupiter-highlight{position:absolute;z-index:4;inset:3% 52% 48% 8%;border-radius:50%;background:linear-gradient(120deg,rgba(255,246,218,.35),transparent);filter:blur(8px);}
+.jupiter-ring{position:absolute;z-index:3;left:-9%;top:36%;width:118%;height:32%;border-radius:50%;transform:rotate(-19deg);pointer-events:none;}
+.jupiter-ring-back{z-index:1;border:8px solid transparent;border-top-color:rgba(224,190,127,.72);border-left-color:rgba(164,117,57,.5);border-right-color:rgba(246,219,163,.58);clip-path:inset(0 0 48% 0);filter:drop-shadow(0 0 5px rgba(219,174,99,.3));}
+.jupiter-ring-front{border:8px solid transparent;border-bottom-color:#d8b77c;border-left-color:rgba(207,163,95,.82);border-right-color:rgba(242,211,151,.88);clip-path:inset(49% 0 0 0);filter:drop-shadow(0 0 7px rgba(226,183,106,.55));}
+.jupiter-ring-front:after{content:"";position:absolute;inset:4px 0 0;border-radius:50%;border-bottom:1px solid rgba(255,235,190,.82);}
+.jupiter-orbit-dot{position:absolute;z-index:5;width:7px;height:7px;left:13%;top:30%;border-radius:50%;background:#ffe5a7;box-shadow:0 0 9px 3px rgba(242,196,111,.72);animation:orbitSpark 7s ease-in-out infinite;}
+.intro-crown{display:none;}
+.intro-kicker{letter-spacing:3.5px;color:#d1b276;font-size:9px;}
+.intro-title{font-size:clamp(48px,12vw,78px);letter-spacing:10px;text-shadow:0 0 36px rgba(217,177,103,.18);}
+.intro-tagline{font-size:9px;letter-spacing:3px;color:#b9ad96;margin-bottom:34px;}
+.intro-enter{min-width:250px;padding:17px 28px;border-radius:2px;letter-spacing:2.5px;box-shadow:0 0 25px rgba(205,158,73,.22),inset 0 1px rgba(255,239,194,.35);}
+.intro-enter:hover{box-shadow:0 0 42px rgba(220,178,99,.48),inset 0 1px rgba(255,239,194,.45);}
+.intro-corner{color:#8e7953;letter-spacing:2.5px;}
+@keyframes jupiterTurn{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+@keyframes jupiterAura{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes orbitSpark{0%,100%{transform:translate(0,0);opacity:.55}50%{transform:translate(22px,-12px);opacity:1}}
+@media(max-width:560px){.jupiter-crest{width:clamp(220px,66vw,300px);margin-bottom:15px}.intro-title{letter-spacing:7px}.intro-tagline{font-size:8px;letter-spacing:2px}.intro-content{padding-top:18px}.intro-enter{min-width:230px}}
+@media(prefers-reduced-motion:reduce){.jupiter-planet,.jupiter-aura,.jupiter-orbit-dot{animation:none!important}}
