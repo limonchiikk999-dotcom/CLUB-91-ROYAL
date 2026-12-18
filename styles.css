@@ -223,3 +223,17 @@ body.intro-open{overflow:hidden}
 #royalIndicatorBar .indicator-toggle:active{transform:translateY(1px)}
 .terminal-quote b{font-variant-numeric:tabular-nums;letter-spacing:.2px}
 @media(max-width:560px){#royalIndicatorBar{gap:6px;padding:8px}.terminal-chart{height:390px}}
+
+
+/* ALL-PAIR / ALL-TIMEFRAME ROYAL CHART */
+.royal-timeframes{display:flex;flex-wrap:wrap;gap:4px;max-width:100%}
+.royal-timeframes .tf{min-width:35px;padding:7px 8px;border:1px solid #6d5936;background:#11110d;color:#b5a17b;border-radius:3px;font:700 9px Manrope,Arial,sans-serif}
+.royal-timeframes .tf.active{border-color:#d6b66d;background:linear-gradient(145deg,#49371c,#19140c);color:#f3d996;box-shadow:0 0 12px #c79b3a24}
+.royal-market-search{display:block;width:calc(100% - 20px);margin:9px 10px;padding:10px 11px;border:1px solid #826b42;border-radius:4px;background:#0b0c0a;color:#f1e4c9;font:500 12px Manrope,Arial,sans-serif;outline:none}
+.royal-market-search:focus{border-color:#d6b66d;box-shadow:0 0 12px #c79b3a22}
+.royal-market-options{max-height:min(52vh,390px);overflow-y:auto}
+.royal-market-empty{padding:18px;color:#a89a7b;font-size:11px;text-align:center}
+.royal-line-legend{display:flex;flex-wrap:wrap;gap:7px 12px;padding:10px 3px;border-bottom:1px solid #8e713a33;color:#b8a77f;font:700 8px Manrope,Arial,sans-serif;letter-spacing:.7px}
+.royal-line-legend span:before{content:"";display:inline-block;width:7px;height:7px;margin:0 6px 0 0;border-radius:50%;background:#4b98ed;box-shadow:0 0 7px #4b98ed66;vertical-align:1px}
+.royal-line-legend span:nth-child(1):before{background:#e8bd54}.royal-line-legend span:nth-child(2):before{background:#d77fb4}.royal-line-legend span:nth-child(3):before{background:#3987db}.royal-line-legend span:nth-child(4):before{background:#e8b83f}.royal-line-legend span:nth-child(5):before{background:#57c69a}.royal-line-legend span:nth-child(6):before{background:#e2c36e}.royal-line-legend span:nth-child(7):before{background:#62c99b}
+@media(max-width:560px){.royal-timeframes{gap:4px}.royal-timeframes .tf{flex:0 0 auto;padding:7px 6px}.royal-line-legend{gap:7px 10px}}
