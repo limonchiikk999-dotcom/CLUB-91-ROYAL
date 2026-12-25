@@ -295,3 +295,83 @@ body.intro-open{overflow:hidden}
 .pulse-verdict p{color:#c3cbe0}
 @media(prefers-reduced-motion:reduce){.royal-analysis-pulse:after,.pulse-gauge:after{animation:none}.pulse-gauge,.pulse-gauge-card{transition:none}}
 @media(max-width:560px){.royal-analysis-pulse:after{animation-duration:12s}.pulse-gauge:before{inset:6px}}
+
+
+/* CLUB 91 · CINEMATIC CONNECTED SYSTEM — inspired by the supplied motion reference */
+:root{--bg:#050505;--surface:#0b0b0b;--surface2:#111;--surface3:#171717;--line:#292929;--gold:#d8d8d8;--gold-hi:#fff;--gold-dim:#929292;--text:#f4f4f4;--muted:#929292;--green:#b7e5cc;--red:#e5b7b7;--blue:#b8d7e5;--purple:#d0c3e6}
+body{background:#050505;color:#f3f3f3}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:radial-gradient(1px 1px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 73% 31%,#fff 98%,transparent),radial-gradient(1px 1px at 42% 76%,#aaa 98%,transparent),radial-gradient(1px 1px at 91% 84%,#fff 98%,transparent);background-size:190px 170px,260px 230px,310px 280px,220px 240px;animation:fieldDrift 34s linear infinite}
+@keyframes fieldDrift{to{background-position:190px -170px,-260px 230px,310px -280px,-220px 240px}}
+.sidebar{background:rgba(5,5,5,.97);border-right:1px solid #ffffff20;backdrop-filter:blur(20px)}
+.brand-mark{border-color:#ffffff70;border-radius:50%;background:#090909;box-shadow:0 0 0 5px #ffffff08,0 0 25px #ffffff13;color:#fff}
+.brand i,.brand small,.workspace-label,.eyebrow,.nav span{color:#c7c7c7}
+.nav{position:relative;border-radius:3px;color:#969696;border:1px solid transparent;transition:color .25s,background .25s,border-color .25s,transform .25s}
+.nav:before{content:"";position:absolute;left:-18px;top:50%;width:0;height:1px;background:#fff;box-shadow:0 0 8px #fff;transition:width .3s}
+.nav:hover,.nav.active{color:#fff;background:linear-gradient(90deg,#ffffff13,transparent);border-color:#ffffff1a;box-shadow:inset 2px 0 #fff,0 0 18px #ffffff08;transform:translateX(2px)}
+.nav.active:before{width:12px}
+.royal-note{border-color:#ffffff2b;border-radius:3px;background:linear-gradient(135deg,#151515,#070707)}
+.royal-note div,.royal-note b{color:#fff;text-shadow:0 0 14px #ffffff55}
+.main{position:relative}
+.topbar{position:relative;border-bottom-color:#ffffff20}
+.topbar:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent,#ffffff55 20%,#fff 50%,#ffffff55 80%,transparent);transform:scaleX(.18);transform-origin:left;animation:topTrack 7s ease-in-out infinite alternate}
+@keyframes topTrack{to{transform:scaleX(1)}}
+.breadcrumb b,.hero h1 em,.page-heading h1 em,.analysis-hero h1 em{color:#fff;text-shadow:0 0 18px #ffffff24}
+.demo-pill,.tag-muted,.live-tag{border-radius:2px;border-color:#ffffff55;color:#fff;background:#ffffff0b}
+.hero{border-radius:3px;border-color:#ffffff36;background:radial-gradient(ellipse at 75% 15%,#ffffff12,transparent 36%),linear-gradient(110deg,#111,#050505 70%);box-shadow:inset 0 1px #ffffff18,0 18px 55px #000}
+.hero:after{border-color:#ffffff16;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff04}
+.hero h1{letter-spacing:-1.9px}
+.hero-emblem .emblem-ring{border-color:#ffffff85;box-shadow:0 0 0 7px #ffffff09,0 0 35px #ffffff19,inset 0 0 22px #ffffff10}
+.hero-emblem .emblem-ring span{color:#fff}
+.panel,.stat-card,.pulse-gauge-card,.selected-position-panel,.royal-performance,.lesson-card{border-radius:3px;border-color:#ffffff24;background:linear-gradient(145deg,#111,#080808 75%);box-shadow:inset 0 1px #ffffff0b,0 14px 36px #0008}
+.panel-head{border-bottom-color:#ffffff16}
+.stat-card strong,.panel-head h2,.pulse-heading h2,.lesson-card h2{color:#fff}
+.stat-card small,.panel-head .eyebrow,.eyebrow{color:#bcbcbc}
+.gold-button,.intro-enter{border-radius:2px;border:1px solid #fff;background:#f2f2f2;color:#050505;box-shadow:0 0 22px #ffffff17;transition:transform .25s,box-shadow .25s,background .25s}
+.gold-button:hover,.intro-enter:hover{transform:translateY(-2px);background:#fff;box-shadow:0 0 30px #ffffff35}
+.text-link,.panel-link{color:#e5e5e5}
+.outline-button,.execution-mode button,.selected-position-clear{border-radius:2px;border-color:#ffffff6b;color:#fff;background:#ffffff08}
+.outline-button:hover,.execution-mode button.is-active{background:#fff;color:#050505;border-color:#fff;box-shadow:0 0 20px #ffffff25}
+.signal-orb,.terminal-signal,.mini-ring,.pulse-gauge{filter:grayscale(1)}
+.signal-orb,.terminal-signal{border-color:#ffffff8c;background:radial-gradient(circle,#242424,#080808 68%);box-shadow:0 0 0 6px #ffffff0b,0 0 28px #ffffff17,inset 0 0 22px #ffffff0b}
+.signal-orb span,.terminal-signal b,.signal-orb.long span,.terminal-signal.long b,.signal-orb.short span,.terminal-signal.short b{color:#fff}
+.pulse-gauge-card{background:linear-gradient(145deg,#141414,#070707)}
+.pulse-gauge{--gauge-color:#fff!important;box-shadow:0 0 16px #ffffff20}
+.pulse-gauge:before{background:radial-gradient(circle at 35% 25%,#252525,#080808 72%);border-color:#ffffff55}
+.pulse-gauge:after{border-color:#ffffff65;box-shadow:0 0 10px #ffffff25,inset 0 0 10px #ffffff10}
+.pulse-gauge b,.pulse-gauge-trend b,.pulse-gauge-volume b{color:#fff;text-shadow:0 0 12px #ffffff66}
+.pulse-verdict{border-color:#ffffff35;background:linear-gradient(100deg,#ffffff0d,#ffffff04)}
+.pulse-signal,.pulse-signal.long,.pulse-signal.short{border-color:#ffffff70;color:#fff;box-shadow:0 0 12px #ffffff14}
+.royal-analysis-pulse{border-color:#ffffff2c;background:radial-gradient(ellipse at 50% 0%,#ffffff0d,transparent 44%),#080808;box-shadow:inset 0 1px #ffffff12,0 16px 38px #0008}
+.royal-analysis-pulse:before{opacity:.42;background-image:radial-gradient(1px 1px at 12% 22%,#fff 99%,transparent),radial-gradient(1px 1px at 73% 17%,#fff 99%,transparent),radial-gradient(1.5px 1.5px at 88% 71%,#fff 99%,transparent),linear-gradient(118deg,transparent 0 31%,#ffffff1a 31.15%,transparent 31.35% 68%,#ffffff1a 68.15%,transparent 68.35%)}
+.royal-analysis-pulse:after{background:linear-gradient(90deg,transparent,#ffffffaa,#fff,transparent);filter:drop-shadow(0 0 5px #fff)}
+.pulse-heading .eyebrow{color:#fff}
+.pulse-gauge{background:conic-gradient(from -90deg,#fff 0deg,#fff var(--gauge-angle),#303030 var(--gauge-angle),#303030 360deg)}
+.pulse-gauge-card>strong{color:#fff}
+.chart,.terminal-main,.market-panel,.watch-panel{border-color:#ffffff20}
+.tf.active{background:#fff;color:#050505;border-color:#fff}
+.direction.selected{background:#fff;color:#050505;border-color:#fff}
+.toast{border-radius:2px;border-color:#ffffff55;background:#101010;color:#fff}
+.page.active{animation:cinematicPageIn .72s cubic-bezier(.2,.7,.15,1) both}
+@keyframes cinematicPageIn{0%{opacity:0;transform:translateY(14px);filter:blur(5px)}45%{opacity:.75;filter:blur(1px)}100%{opacity:1;transform:none;filter:none}}
+/* Continuous line motif ties every workspace together */
+.page:before{content:"";display:block;width:100%;height:1px;margin:-7px 0 17px;background:linear-gradient(90deg,#fff, #ffffff35 28%,transparent 78%);opacity:.35;transform-origin:left;animation:sectionLineIn .9s ease both}
+@keyframes sectionLineIn{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:.35}}
+.motion-bridge{position:fixed;inset:0;z-index:8500;display:grid;place-items:center;pointer-events:none;opacity:0;visibility:hidden;background:#030303eF;overflow:hidden}
+.motion-bridge.run{visibility:visible;animation:bridgeFade 1.05s ease both}
+.motion-bridge-line{position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,#fff,transparent);transform:scaleX(0);box-shadow:0 0 16px #fff}
+.motion-bridge.run .motion-bridge-line{animation:bridgeLine .82s cubic-bezier(.3,.7,.2,1) both}
+.motion-bridge-orbit{position:absolute;width:min(48vw,260px);aspect-ratio:1;border:1px solid #ffffff55;border-radius:50%;box-shadow:0 0 0 18px #ffffff08,0 0 0 48px #ffffff05,0 0 36px #ffffff16;transform:scale(.25);opacity:0}
+.motion-bridge.run .motion-bridge-orbit{animation:bridgeOrbit .95s cubic-bezier(.16,.7,.18,1) both}
+.motion-bridge-orbit i{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff}
+.motion-bridge-orbit i:nth-child(1){top:-3px;left:50%}.motion-bridge-orbit i:nth-child(2){right:8%;bottom:22%}.motion-bridge-orbit i:nth-child(3){left:12%;bottom:18%}
+.motion-bridge-core{position:relative;width:76px;height:76px;display:grid;place-items:center;border:1px solid #fff;border-radius:50%;background:#050505;color:#fff;font:800 21px Manrope;letter-spacing:2px;box-shadow:0 0 0 8px #ffffff0c,0 0 32px #ffffff55;opacity:0;transform:scale(.65)}
+.motion-bridge.run .motion-bridge-core{animation:bridgeCore .7s .08s ease both}
+.motion-bridge-label{position:absolute;top:calc(50% + 72px);color:#fff;font:700 9px Manrope;letter-spacing:3px;opacity:0;transform:translateY(8px)}
+.motion-bridge.run .motion-bridge-label{animation:bridgeLabel .55s .25s ease both}
+@keyframes bridgeLine{0%{transform:scaleX(0)}45%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes bridgeOrbit{0%{opacity:0;transform:scale(.25) rotate(-35deg)}35%{opacity:1}100%{opacity:0;transform:scale(1.12) rotate(45deg)}}
+@keyframes bridgeCore{to{opacity:1;transform:scale(1)}}
+@keyframes bridgeLabel{to{opacity:.9;transform:none}}
+@keyframes bridgeFade{0%{opacity:0}12%{opacity:1}78%{opacity:1}100%{opacity:0;visibility:hidden}}
+@media(max-width:850px){.main{padding-left:14px;padding-right:14px}.motion-bridge-core{width:64px;height:64px}.motion-bridge-label{font-size:8px;letter-spacing:2px}}
+@media(prefers-reduced-motion:reduce){body:before,.topbar:after,.page.active,.page:before,.motion-bridge *{animation:none!important;transition:none!important}.motion-bridge.run{opacity:0;visibility:hidden}}
